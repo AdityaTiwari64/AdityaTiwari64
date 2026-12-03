@@ -1,7 +1,7 @@
 {
   "username": "AdityaTiwari64",
-  "fetched_at": "2026-12-02T02:21:36.636786Z",
-  "total": 302,
+  "fetched_at": "2026-12-03T07:12:26.947961Z",
+  "total": 314,
   "days": [
     {
       "date": "2025-11-30",
@@ -1469,15 +1469,19 @@
     },
     {
       "date": "2026-12-01",
-      "count": 1
+      "count": 2
     },
     {
       "date": "2026-12-02",
-      "count": 0
+      "count": 10
+    },
+    {
+      "date": "2026-12-03",
+      "count": 1
     }
   ],
-  "current_streak": 137,
-  "longest_streak": 137,
+  "current_streak": 139,
+  "longest_streak": 139,
   "best_day": {
     "date": "2026-05-10",
     "count": 20
@@ -1496,6 +1500,6 @@
     "2026-09": 30,
     "2026-10": 31,
     "2026-11": 41,
-    "2026-12": 1
+    "2026-12": 13
   }
 }
